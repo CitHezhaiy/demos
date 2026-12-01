@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b0b0f">
+<title>Сантехник</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>:root{--c:#1d6fd8;--soft:rgba(29,111,216,.1);--c3:rgba(29,111,216,.45)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{--ink:#0b0b0f;--ink2:#16161c;--line:#e6e6e3;--bg:#f4f4f1;--mute:#6b6b74;
+ --h:"Unbounded","Arial Black",sans-serif;--t:"Manrope",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+ --m:"JetBrains Mono",ui-monospace,Consolas,monospace}
+body{font-family:var(--t);color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;
+ padding-bottom:84px;background-image:linear-gradient(rgba(0,0,0,.035) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(0,0,0,.035) 1px,transparent 1px);background-size:44px 44px}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--m);font-size:13px;letter-spacing:.02em}
+.demo{background:var(--ink);color:#8b8b95;text-align:center;padding:8px 16px;border-bottom:1px solid #222}
+.hero{position:relative;overflow:hidden;background:var(--ink);color:#fff;padding:40px 0 48px;
+ background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px}
+.glow{position:absolute;width:520px;height:520px;border-radius:50%;right:-220px;top:-160px;
+ background:radial-gradient(circle,var(--c) 0%,transparent 65%);opacity:.55;filter:blur(10px);
+ animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
+.glow.b{left:-260px;right:auto;top:auto;bottom:-300px;opacity:.25;animation-duration:18s}
+@keyframes drift{to{transform:translate(-60px,50px) scale(1.12)}}
+.big-num{position:absolute;right:-6px;bottom:-26px;font-family:var(--h);font-weight:800;font-size:150px;line-height:1;
+ color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.13);pointer-events:none;letter-spacing:-.04em}
+.hero .wrap{position:relative}
+.kicker{color:#9a9aa4;margin-bottom:18px}
+.kicker b{color:var(--c);font-weight:600}
+h1{font-family:var(--h);font-weight:800;font-size:34px;line-height:1.12;letter-spacing:-.02em}
+h1 mark{display:inline-block;background:#fff;color:var(--ink);border-radius:14px;padding:2px 14px 6px;margin:4px 0}
+.who{margin-top:16px;font-weight:700;font-size:17px}
+.tag{margin-top:8px;color:#b4b4bd;font-size:17px;max-width:600px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid rgba(255,255,255,.14);background:#16161c;border-radius:999px;padding:7px 13px;
+ color:#e4e4ea}
+.chip i{color:#f5b301;font-style:normal}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;
+ font-weight:700;font-size:16px;border-radius:14px;padding:15px 22px;min-height:54px;
+ transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--c);color:#fff;box-shadow:0 10px 30px -10px var(--c)}
+.btn-main:after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 var(--c);
+ animation:ring 2.4s ease-out infinite}
+@keyframes ring{0%{box-shadow:0 0 0 0 var(--c3)}80%,100%{box-shadow:0 0 0 14px transparent}}
+.btn-alt{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.22)}
+.btn-alt:hover{background:rgba(255,255,255,.12)}
+section{padding:46px 0 6px}
+.label{color:var(--mute);margin-bottom:10px}
+.label b{color:var(--c);font-weight:600}
+h2{font-family:var(--h);font-weight:800;font-size:25px;line-height:1.15;letter-spacing:-.02em;margin-bottom:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.price .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 20px;
+ border-bottom:1px solid var(--line)}
+.price .row:last-child{border-bottom:0}
+.price b{font-weight:600}
+.price span{font-family:var(--m);font-weight:600;color:var(--c);white-space:nowrap;font-size:15px}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
+.perks{display:grid;gap:10px}
+.perk{display:flex;gap:16px;align-items:center;padding:16px 18px;font-weight:600}
+.perk em{flex:none;font-style:normal;font-family:var(--m);font-size:13px;color:var(--c);background:var(--soft);
+ border-radius:8px;padding:4px 8px}
+.steps{display:grid;gap:10px}
+.step{padding:18px 20px 20px;font-weight:600}
+.step:before{content:attr(data-n);display:block;margin-bottom:6px;line-height:1;
+ font-family:var(--h);font-weight:800;font-size:34px;color:transparent;-webkit-text-stroke:1.3px var(--c)}
+.dark{background:var(--ink);color:#fff;border-color:#222}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ph div{aspect-ratio:1;border-radius:16px;border:1px dashed #cfcfca;display:flex;align-items:flex-end;padding:10px;
+ color:var(--mute);background:repeating-linear-gradient(135deg,#fff 0 10px,#f6f6f3 10px 20px)}
+.rating{padding:26px 22px}
+.rating .score{font-family:var(--h);font-weight:800;font-size:46px;line-height:1}
+.rating .stars{color:#f5b301;font-size:20px;letter-spacing:3px;margin:10px 0 6px}
+.rating p{color:#b4b4bd}
+.empty{padding:22px;color:var(--mute);border-style:dashed}
+details{margin-bottom:10px;overflow:hidden}
+summary{cursor:pointer;font-weight:700;padding:18px 54px 18px 20px;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);width:28px;height:28px;
+ border-radius:8px;background:var(--ink);color:#fff;font-family:var(--m);display:flex;align-items:center;
+ justify-content:center;transition:transform .25s}
+details[open] summary:after{transform:translateY(-50%) rotate(45deg)}
+details p{padding:0 20px 18px;color:#4b4b55}
+.contacts{position:relative;overflow:hidden;padding:30px 22px;border-radius:26px}
+.contacts .glow{width:360px;height:360px;right:-160px;top:-160px}
+.contacts>*:not(.glow){position:relative}
+.contacts h2{margin-bottom:8px}
+.contacts .phone{display:block;font-family:var(--h);font-weight:800;font-size:22px;white-space:nowrap;text-decoration:none;margin:14px 0 6px;
+ letter-spacing:-.01em}
+.contacts p{color:#a4a4ae}
+footer{text-align:center;color:var(--mute);padding:30px 20px 34px;line-height:1.8}
+.bar{position:fixed;left:10px;right:10px;bottom:10px;display:flex;gap:8px;padding:8px;border-radius:20px;
+ background:rgba(11,11,15,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);z-index:10;
+ box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.bar a{flex:1;text-align:center;text-decoration:none;font-weight:700;border-radius:14px;padding:13px 8px;color:#fff;
+ background:rgba(255,255,255,.08)}
+.bar a.call{background:var(--c)}
+.bar a.wa{background:#1fa855}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+.hero .rv{transition-delay:calc(var(--i,0) * 90ms)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}
+ .js .rv{opacity:1;transform:none}}
+@media(min-width:720px){
+ body{padding-bottom:0}.bar{display:none}
+ .hero{padding:80px 0 90px}h1{font-size:54px}.big-num{font-size:300px;bottom:-40px;right:2%}
+ h2{font-size:34px}section{padding:70px 0 10px}
+ .perks{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(3,1fr)}
+ .step{padding:24px 24px 28px}.step:before{font-size:48px;margin-bottom:14px}
+ .ph{grid-template-columns:repeat(6,1fr)}
+ .contacts{padding:50px 46px}.contacts .phone{font-size:40px}
+}
+</style><script>
+document.documentElement.classList.add('js');
+addEventListener('DOMContentLoaded',function(){
+ var els=document.querySelectorAll('.rv');
+ if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){
+  x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+ els.forEach(function(e){io.observe(e)});
+});
+</script></head><body>
+<div class="demo mono">// демо-версия сайта</div>
+<header class="hero"><div class="glow"></div><div class="glow b"></div>
+
+<div class="wrap">
+<div class="kicker mono rv" style="--i:0"><b>//</b> сантехник</div>
+<h1 class="rv" style="--i:1"><mark>Сантехник</mark></h1>
+
+<p class="tag rv" style="--i:3">Устраню течь и засор, установлю сантехнику и технику — аккуратно и с гарантией</p>
+
+
+</div></header><main class="wrap">
+<section><div class="label mono"><b>//</b> 01 · услуги</div><h2 class="rv">Услуги и цены</h2><div class="card price rv"><div class="row"><b>Замена смесителя</b><span>от 800 ₽</span></div><div class="row"><b>Установка унитаза</b><span>от 2 000 ₽</span></div><div class="row"><b>Устранение засора</b><span>от 1 000 ₽</span></div><div class="row"><b>Подключение стиральной машины</b><span>от 1 200 ₽</span></div><div class="row"><b>Установка водонагревателя</b><span>от 2 500 ₽</span></div><div class="row"><b>Замена труб, разводка</b><span>от 3 000 ₽</span></div></div><p class="note">Точную цену называю после осмотра — до начала работ.</p></section>
+<section><div class="label mono"><b>//</b> 02 · преимущества</div><h2 class="rv">Почему выбирают меня</h2><div class="perks"><div class="card perk rv"><em>01</em>Выезд в день обращения</div><div class="card perk rv"><em>02</em>Свой инструмент и расходники</div><div class="card perk rv"><em>03</em>Цену называю до начала работ</div><div class="card perk rv"><em>04</em>Гарантия на работу</div><div class="card perk rv"><em>05</em>Убираю за собой</div></div></section>
+<section><div class="label mono"><b>//</b> 03 · как это работает</div><h2 class="rv">Как я работаю</h2><div class="steps"><div class="card step rv" data-n="01">Звоните или пишите — опишите, что случилось</div><div class="card step rv" data-n="02">Приезжаю, смотрю и называю точную цену</div><div class="card step rv" data-n="03">Делаю работу, оплата после проверки</div></div></section>
+<section><div class="label mono"><b>//</b> 04 · работы</div><h2 class="rv">Мои работы</h2><div class="ph rv"><div class="mono">фото работы</div><div class="mono">фото работы</div><div class="mono">фото работы</div><div class="mono">фото работы</div><div class="mono">фото работы</div><div class="mono">фото работы</div></div><p class="note">Здесь будут фотографии ваших работ.</p></section>
+<section><div class="label mono"><b>//</b> 05 · отзывы</div><h2 class="rv">Отзывы</h2><div class="card empty rv">Здесь будут отзывы ваших клиентов — например, перенесём их с Авито.</div></section>
+<section><div class="label mono"><b>//</b> 06 · вопросы</div><h2 class="rv">Частые вопросы</h2><details class="card rv"><summary>Сколько стоит выезд?</summary><p>Выезд бесплатный, если делаем работу. Только осмотр — по договорённости.</p></details><details class="card rv"><summary>Можно купить материалы заранее?</summary><p>Да. Могу подсказать, что купить, или привезти своё.</p></details><details class="card rv"><summary>Когда сможете приехать?</summary><p>Обычно в день обращения или на следующий — договоримся на удобное время.</p></details></section>
+<section><div class="card dark contacts rv"><div class="glow"></div>
+<div class="label mono" style="color:#8b8b95"><b>//</b> связаться</div>
+<h2>Напишите — отвечу</h2>
+
+
+
+</div></section></main>
+<footer class="mono">Сантехник<br>// демо-версия сайта · подготовил Алексей · +79521453650</footer>
+</body></html>
